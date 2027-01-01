@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#005b8e"/>
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#d95d39"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2e7d32"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4527a0"/>
+    </marker>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="756" height="336" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="26" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#005b8e" text-anchor="middle">Double périodicité d'une onde progressive périodique (ne pas confondre !)</text>
+  <rect x="20" y="42" width="350" height="252" rx="6" fill="#f8fafc" stroke="#005b8e" stroke-width="1.4"/>
+  <rect x="20" y="42" width="350" height="30" rx="6" fill="#005b8e"/>
+  <text x="195" y="61" font-family="DejaVu Sans" font-size="11.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Périodicité TEMPORELLE (à x fixé)</text>
+  <text x="195" y="89" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle">Élongation d'un point M en fonction du temps t</text>
+  <line x1="60" y1="175" x2="345" y2="175" stroke="#334155" stroke-width="1.4" marker-end="url(#arrDark)"/>
+  <line x1="65" y1="240" x2="65" y2="105" stroke="#334155" stroke-width="1.4" marker-end="url(#arrDark)"/>
+  <text x="58" y="108" font-family="DejaVu Sans" font-size="10.5" fill="#334155" text-anchor="end">y</text>
+  <text x="348" y="179" font-family="DejaVu Sans" font-size="10.5" fill="#334155">t</text>
+  <polyline points="65.0,175.0 67.0,169.2 69.0,163.5 71.0,158.0 73.0,152.7 75.0,147.7 77.0,143.2 79.0,139.1 81.0,135.5 83.0,132.5 85.0,130.1 87.0,128.4 89.0,127.3 91.0,127.0 93.0,127.3 95.0,128.4 97.0,130.1 99.0,132.5 101.0,135.5 103.0,139.1 105.0,143.2 107.0,147.7 109.0,152.7 111.0,158.0 113.0,163.5 115.0,169.2 117.0,175.0 119.0,180.8 121.0,186.5 123.0,192.0 125.0,197.3 127.0,202.3 129.0,206.8 131.0,210.9 133.0,214.5 135.0,217.5 137.0,219.9 139.0,221.6 141.0,222.7 143.0,223.0 145.0,222.7 147.0,221.6 149.0,219.9 151.0,217.5 153.0,214.5 155.0,210.9 157.0,206.8 159.0,202.3 161.0,197.3 163.0,192.0 165.0,186.5 167.0,180.8 169.0,175.0 171.0,169.2 173.0,163.5 175.0,158.0 177.0,152.7 179.0,147.7 181.0,143.2 183.0,139.1 185.0,135.5 187.0,132.5 189.0,130.1 191.0,128.4 193.0,127.3 195.0,127.0 197.0,127.3 199.0,128.4 201.0,130.1 203.0,132.5 205.0,135.5 207.0,139.1 209.0,143.2 211.0,147.7 213.0,152.7 215.0,158.0 217.0,163.5 219.0,169.2 221.0,175.0 223.0,180.8 225.0,186.5 227.0,192.0 229.0,197.3 231.0,202.3 233.0,206.8 235.0,210.9 237.0,214.5 239.0,217.5 241.0,219.9 243.0,221.6 245.0,222.7 247.0,223.0 249.0,222.7 251.0,221.6 253.0,219.9 255.0,217.5 257.0,214.5 259.0,210.9 261.0,206.8 263.0,202.3 265.0,197.3 267.0,192.0 269.0,186.5 271.0,180.8 273.0,175.0 275.0,169.2 277.0,163.5 279.0,158.0 281.0,152.7 283.0,147.7 285.0,143.2 287.0,139.1 289.0,135.5 291.0,132.5 293.0,130.1 295.0,128.4 297.0,127.3 299.0,127.0 301.0,127.3 303.0,128.4 305.0,130.1 307.0,132.5 309.0,135.5 311.0,139.1 313.0,143.2 315.0,147.7 317.0,152.7 319.0,158.0 321.0,163.5 323.0,169.2 325.0,175.0 327.0,180.8 329.0,186.5 331.0,192.0" fill="none" stroke="#005b8e" stroke-width="2.5"/>
+  <line x1="91" y1="117" x2="91" y2="128" stroke="#d95d39" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <line x1="195" y1="117" x2="195" y2="128" stroke="#d95d39" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <line x1="93" y1="115" x2="193" y2="115" stroke="#d95d39" stroke-width="2.2" marker-start="url(#arrOrange)" marker-end="url(#arrOrange)"/>
+  <text x="143" y="110" font-family="DejaVu Sans" font-size="11.5" font-weight="bold" fill="#d95d39" text-anchor="middle">T (en s)</text>
+  <line x1="299" y1="175" x2="299" y2="129" stroke="#4527a0" stroke-width="1.8" marker-end="url(#arrViolet)"/>
+  <text x="307" y="155" font-family="DejaVu Sans" font-size="10.5" font-weight="bold" fill="#4527a0">A</text>
+  <rect x="35" y="248" width="320" height="36" rx="4" fill="#fff7ed" stroke="#d95d39" stroke-width="1"/>
+  <text x="195" y="263" font-family="DejaVu Sans" font-size="10" font-weight="bold" fill="#d95d39" text-anchor="middle">Période temporelle T = 1 / f</text>
+  <text x="195" y="277" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">Imposée uniquement par la source</text>
+  <rect x="390" y="42" width="350" height="252" rx="6" fill="#f8fafc" stroke="#2e7d32" stroke-width="1.4"/>
+  <rect x="390" y="42" width="350" height="30" rx="6" fill="#2e7d32"/>
+  <text x="565" y="61" font-family="DejaVu Sans" font-size="11.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Périodicité SPATIALE (à t fixé)</text>
+  <text x="565" y="89" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle">Photographie du milieu en fonction de la position x</text>
+  <line x1="430" y1="175" x2="715" y2="175" stroke="#334155" stroke-width="1.4" marker-end="url(#arrDark)"/>
+  <line x1="435" y1="240" x2="435" y2="105" stroke="#334155" stroke-width="1.4" marker-end="url(#arrDark)"/>
+  <text x="428" y="108" font-family="DejaVu Sans" font-size="10.5" fill="#334155" text-anchor="end">y</text>
+  <text x="718" y="179" font-family="DejaVu Sans" font-size="10.5" fill="#334155">x</text>
+  <polyline points="435.0,175.0 437.0,169.2 439.0,163.5 441.0,158.0 443.0,152.7 445.0,147.7 447.0,143.2 449.0,139.1 451.0,135.5 453.0,132.5 455.0,130.1 457.0,128.4 459.0,127.3 461.0,127.0 463.0,127.3 465.0,128.4 467.0,130.1 469.0,132.5 471.0,135.5 473.0,139.1 475.0,143.2 477.0,147.7 479.0,152.7 481.0,158.0 483.0,163.5 485.0,169.2 487.0,175.0 489.0,180.8 491.0,186.5 493.0,192.0 495.0,197.3 497.0,202.3 499.0,206.8 501.0,210.9 503.0,214.5 505.0,217.5 507.0,219.9 509.0,221.6 511.0,222.7 513.0,223.0 515.0,222.7 517.0,221.6 519.0,219.9 521.0,217.5 523.0,214.5 525.0,210.9 527.0,206.8 529.0,202.3 531.0,197.3 533.0,192.0 535.0,186.5 537.0,180.8 539.0,175.0 541.0,169.2 543.0,163.5 545.0,158.0 547.0,152.7 549.0,147.7 551.0,143.2 553.0,139.1 555.0,135.5 557.0,132.5 559.0,130.1 561.0,128.4 563.0,127.3 565.0,127.0 567.0,127.3 569.0,128.4 571.0,130.1 573.0,132.5 575.0,135.5 577.0,139.1 579.0,143.2 581.0,147.7 583.0,152.7 585.0,158.0 587.0,163.5 589.0,169.2 591.0,175.0 593.0,180.8 595.0,186.5 597.0,192.0 599.0,197.3 601.0,202.3 603.0,206.8 605.0,210.9 607.0,214.5 609.0,217.5 611.0,219.9 613.0,221.6 615.0,222.7 617.0,223.0 619.0,222.7 621.0,221.6 623.0,219.9 625.0,217.5 627.0,214.5 629.0,210.9 631.0,206.8 633.0,202.3 635.0,197.3 637.0,192.0 639.0,186.5 641.0,180.8 643.0,175.0 645.0,169.2 647.0,163.5 649.0,158.0 651.0,152.7 653.0,147.7 655.0,143.2 657.0,139.1 659.0,135.5 661.0,132.5 663.0,130.1 665.0,128.4 667.0,127.3 669.0,127.0 671.0,127.3 673.0,128.4 675.0,130.1 677.0,132.5 679.0,135.5 681.0,139.1 683.0,143.2 685.0,147.7 687.0,152.7 689.0,158.0 691.0,163.5 693.0,169.2 695.0,175.0 697.0,180.8 699.0,186.5 701.0,192.0" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+  <circle cx="461" cy="127" r="4.5" fill="#005b8e"/>
+  <text x="453" y="139" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#005b8e" text-anchor="end">M₁</text>
+  <circle cx="565" cy="127" r="4.5" fill="#005b8e"/>
+  <text x="573" y="139" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#005b8e">M₂</text>
+  <circle cx="513" cy="223" r="4.5" fill="#d95d39"/>
+  <text x="513" y="238" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#d95d39" text-anchor="middle">M₃ (opp. phase)</text>
+  <line x1="463" y1="115" x2="563" y2="115" stroke="#2e7d32" stroke-width="2.2" marker-start="url(#arrGreen)" marker-end="url(#arrGreen)"/>
+  <text x="513" y="110" font-family="DejaVu Sans" font-size="11.5" font-weight="bold" fill="#2e7d32" text-anchor="middle">λ (en m)</text>
+  <line x1="461" y1="175" x2="513" y2="175" stroke="#d95d39" stroke-width="1.8" marker-start="url(#arrOrange)" marker-end="url(#arrOrange)"/>
+  <text x="487" y="168" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#d95d39" text-anchor="middle">λ / 2</text>
+  <rect x="405" y="248" width="320" height="36" rx="4" fill="#e0f2f1" stroke="#2e7d32" stroke-width="1"/>
+  <text x="565" y="263" font-family="DejaVu Sans" font-size="10" font-weight="bold" fill="#2e7d32" text-anchor="middle">Longueur d'onde λ = v × T = v / f</text>
+  <text x="565" y="277" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">Dépend de la source (T) ET du milieu (v)</text>
+  <rect x="140" y="304" width="480" height="26" rx="5" fill="#e8f4f8" stroke="#005b8e" stroke-width="1.2"/>
+  <text x="380" y="321" font-family="DejaVu Sans" font-size="11" font-weight="bold" fill="#005b8e" text-anchor="middle">M₁ et M₂ vibrent en phase (d = k·λ)   •   M₁ et M₃ en opposition de phase (d = (2k+1)·λ/2)</text>
+</svg>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#005b8e"/>
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#d95d39"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2e7d32"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4527a0"/>
+    </marker>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="756" height="326" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="26" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#005b8e" text-anchor="middle">Trois situations de propagation d'une perturbation mécanique</text>
+  <rect x="18" y="42" width="232" height="270" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="18" y="42" width="232" height="28" rx="6" fill="#005b8e"/>
+  <text x="134" y="60" font-family="DejaVu Sans" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1. Double pendule et barre</text>
+  <line x1="45" y1="95" x2="225" y2="95" stroke="#334155" stroke-width="3"/>
+  <line x1="78" y1="95" x2="48" y2="178" stroke="#64748b" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="48" cy="182" r="9" fill="#d95d39" fill-opacity="0.35" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="78" y1="95" x2="78" y2="180" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="78" cy="184" r="9" fill="#d95d39"/>
+  <path d="M 54 196 Q 66 206 76 196" fill="none" stroke="#d95d39" stroke-width="1.6" marker-end="url(#arrOrange)"/>
+  <rect x="87" y="177" width="96" height="14" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+  <text x="135" y="168" font-family="DejaVu Sans" font-size="9.5" fill="#005b8e" font-weight="bold" text-anchor="middle">Barre métallique</text>
+  <line x1="95" y1="205" x2="173" y2="205" stroke="#2e7d32" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="134" y="220" font-family="DejaVu Sans" font-size="9.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">Propagation →</text>
+  <line x1="192" y1="95" x2="192" y2="180" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="192" y1="95" x2="218" y2="175" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="192" cy="184" r="9" fill="#e0f2f1" stroke="#005b8e" stroke-width="1.5"/>
+  <circle cx="220" cy="179" r="9" fill="#005b8e"/>
+  <text x="78" y="242" font-family="DejaVu Sans" font-size="9" fill="#334155" text-anchor="middle">Bille 1</text>
+  <text x="200" y="242" font-family="DejaVu Sans" font-size="9" fill="#334155" text-anchor="middle">Bille 2</text>
+  <text x="134" y="268" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">Le choc se transmet par</text>
+  <text x="134" y="283" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">compression de proche en proche</text>
+  <text x="134" y="299" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#005b8e" text-anchor="middle">sans déplacement global de la barre</text>
+  <rect x="264" y="42" width="232" height="270" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="264" y="42" width="232" height="28" rx="6" fill="#005b8e"/>
+  <text x="380" y="60" font-family="DejaVu Sans" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2. Phénomène de la « ola »</text>
+  <line x1="280" y1="205" x2="480" y2="205" stroke="#64748b" stroke-width="2"/>
+  <circle cx="292" cy="171" r="6" fill="#005b8e"/>
+  <line x1="292" y1="177" x2="292" y2="195" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="286" y1="189" x2="298" y2="189" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="288" y1="195" x2="287" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="296" y1="195" x2="297" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <circle cx="314" cy="171" r="6" fill="#005b8e"/>
+  <line x1="314" y1="177" x2="314" y2="195" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="308" y1="189" x2="320" y2="189" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="310" y1="195" x2="309" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="318" y1="195" x2="319" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <circle cx="336" cy="159" r="6" fill="#005b8e"/>
+  <line x1="336" y1="165" x2="336" y2="183" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="329" y1="153" x2="336" y2="169" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="343" y1="153" x2="336" y2="169" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="332" y1="183" x2="331" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="340" y1="183" x2="341" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <circle cx="358" cy="143" r="6" fill="#d95d39"/>
+  <line x1="358" y1="149" x2="358" y2="167" stroke="#d95d39" stroke-width="2.2"/>
+  <line x1="351" y1="137" x2="358" y2="153" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="365" y1="137" x2="358" y2="153" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="354" y1="167" x2="353" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="362" y1="167" x2="363" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <circle cx="380" cy="135" r="6" fill="#d95d39"/>
+  <line x1="380" y1="141" x2="380" y2="159" stroke="#d95d39" stroke-width="2.2"/>
+  <line x1="373" y1="129" x2="380" y2="145" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="387" y1="129" x2="380" y2="145" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="376" y1="159" x2="375" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="384" y1="159" x2="385" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <circle cx="402" cy="143" r="6" fill="#d95d39"/>
+  <line x1="402" y1="149" x2="402" y2="167" stroke="#d95d39" stroke-width="2.2"/>
+  <line x1="395" y1="137" x2="402" y2="153" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="409" y1="137" x2="402" y2="153" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="398" y1="167" x2="397" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <line x1="406" y1="167" x2="407" y2="205" stroke="#d95d39" stroke-width="1.8"/>
+  <circle cx="424" cy="159" r="6" fill="#005b8e"/>
+  <line x1="424" y1="165" x2="424" y2="183" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="417" y1="153" x2="424" y2="169" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="431" y1="153" x2="424" y2="169" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="420" y1="183" x2="419" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="428" y1="183" x2="429" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <circle cx="446" cy="171" r="6" fill="#005b8e"/>
+  <line x1="446" y1="177" x2="446" y2="195" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="440" y1="189" x2="452" y2="189" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="442" y1="195" x2="441" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="450" y1="195" x2="451" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <circle cx="468" cy="171" r="6" fill="#005b8e"/>
+  <line x1="468" y1="177" x2="468" y2="195" stroke="#005b8e" stroke-width="2.2"/>
+  <line x1="462" y1="189" x2="474" y2="189" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="464" y1="195" x2="463" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="472" y1="195" x2="473" y2="205" stroke="#005b8e" stroke-width="1.8"/>
+  <line x1="380" y1="120" x2="380" y2="96" stroke="#d95d39" stroke-width="2" marker-end="url(#arrOrange)"/>
+  <text x="380" y="90" font-family="DejaVu Sans" font-size="9" font-weight="bold" fill="#d95d39" text-anchor="middle">Mouvement vertical</text>
+  <line x1="310" y1="224" x2="450" y2="224" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <text x="380" y="240" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#2e7d32" text-anchor="middle">Propagation horizontale →</text>
+  <text x="380" y="268" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">10 spectateurs espacés de 0,60 m</text>
+  <text x="380" y="283" font-family="DejaVu Sans" font-size="9.5" fill="#334155" text-anchor="middle">(distance totale : 5,4 m en 1,8 s)</text>
+  <text x="380" y="299" font-family="DejaVu Sans" font-size="9.5" font-weight="bold" fill="#005b8e" text-anchor="middle">Aucun spectateur ne change de siège</text>
+  <rect x="510" y="42" width="232" height="270" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="510" y="42" width="232" height="28" rx="6" fill="#005b8e"/>
+  <text x="626" y="60" font-family="DejaVu Sans" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3. Ondes sismiques P et S</text>
+  <text x="526" y="92" font-family="DejaVu Sans" font-size="10" font-weight="bold" fill="#005b8e">Onde P (v<tspan dy="2.5" font-size="80%">P</tspan><tspan dy="-2.5"> </tspan> = 6,0 km·s⁻¹)</text>
+  <line x1="530" y1="102" x2="530" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="552" y1="102" x2="552" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="574" y1="102" x2="574" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="594" y1="102" x2="594" y2="142" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="606" y1="102" x2="606" y2="142" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="616" y1="102" x2="616" y2="142" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="626" y1="102" x2="626" y2="142" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="638" y1="102" x2="638" y2="142" stroke="#d95d39" stroke-width="1.5"/>
+  <line x1="658" y1="102" x2="658" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="680" y1="102" x2="680" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="702" y1="102" x2="702" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="722" y1="102" x2="722" y2="142" stroke="#005b8e" stroke-width="1.5"/>
+  <line x1="530" y1="102" x2="722" y2="102" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="530" y1="122" x2="722" y2="122" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="530" y1="142" x2="722" y2="142" stroke="#64748b" stroke-width="1.1"/>
+  <text x="626" y="158" font-family="DejaVu Sans" font-size="9.2" fill="#334155" text-anchor="middle">Compression / dilatation (longitudinale)</text>
+  <text x="526" y="190" font-family="DejaVu Sans" font-size="10" font-weight="bold" fill="#2e7d32">Onde S (v<tspan dy="2.5" font-size="80%">S</tspan><tspan dy="-2.5"> </tspan> = 4,0 km·s⁻¹)</text>
+  <polyline points="530.0,208.0 533.0,205.7 536.0,203.4 539.0,201.3 542.0,199.5 545.0,198.0 548.0,196.9 551.0,196.2 554.0,196.0 557.0,196.2 560.0,196.9 563.0,198.0 566.0,199.5 569.0,201.3 572.0,203.4 575.0,205.7 578.0,208.0 581.0,210.3 584.0,212.6 587.0,214.7 590.0,216.5 593.0,218.0 596.0,219.1 599.0,219.8 602.0,220.0 605.0,219.8 608.0,219.1 611.0,218.0 614.0,216.5 617.0,214.7 620.0,212.6 623.0,210.3 626.0,208.0 629.0,205.7 632.0,203.4 635.0,201.3 638.0,199.5 641.0,198.0 644.0,196.9 647.0,196.2 650.0,196.0 653.0,196.2 656.0,196.9 659.0,198.0 662.0,199.5 665.0,201.3 668.0,203.4 671.0,205.7 674.0,208.0 677.0,210.3 680.0,212.6 683.0,214.7 686.0,216.5 689.0,218.0 692.0,219.1 695.0,219.8 698.0,220.0 701.0,219.8 704.0,219.1 707.0,218.0 710.0,216.5 713.0,214.7 716.0,212.6 719.0,210.3 722.0,208.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+  <polyline points="530.0,224.0 533.0,221.7 536.0,219.4 539.0,217.3 542.0,215.5 545.0,214.0 548.0,212.9 551.0,212.2 554.0,212.0 557.0,212.2 560.0,212.9 563.0,214.0 566.0,215.5 569.0,217.3 572.0,219.4 575.0,221.7 578.0,224.0 581.0,226.3 584.0,228.6 587.0,230.7 590.0,232.5 593.0,234.0 596.0,235.1 599.0,235.8 602.0,236.0 605.0,235.8 608.0,235.1 611.0,234.0 614.0,232.5 617.0,230.7 620.0,228.6 623.0,226.3 626.0,224.0 629.0,221.7 632.0,219.4 635.0,217.3 638.0,215.5 641.0,214.0 644.0,212.9 647.0,212.2 650.0,212.0 653.0,212.2 656.0,212.9 659.0,214.0 662.0,215.5 665.0,217.3 668.0,219.4 671.0,221.7 674.0,224.0 677.0,226.3 680.0,228.6 683.0,230.7 686.0,232.5 689.0,234.0 692.0,235.1 695.0,235.8 698.0,236.0 701.0,235.8 704.0,235.1 707.0,234.0 710.0,232.5 713.0,230.7 716.0,228.6 719.0,226.3 722.0,224.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+  <polyline points="530.0,240.0 533.0,237.7 536.0,235.4 539.0,233.3 542.0,231.5 545.0,230.0 548.0,228.9 551.0,228.2 554.0,228.0 557.0,228.2 560.0,228.9 563.0,230.0 566.0,231.5 569.0,233.3 572.0,235.4 575.0,237.7 578.0,240.0 581.0,242.3 584.0,244.6 587.0,246.7 590.0,248.5 593.0,250.0 596.0,251.1 599.0,251.8 602.0,252.0 605.0,251.8 608.0,251.1 611.0,250.0 614.0,248.5 617.0,246.7 620.0,244.6 623.0,242.3 626.0,240.0 629.0,237.7 632.0,235.4 635.0,233.3 638.0,231.5 641.0,230.0 644.0,228.9 647.0,228.2 650.0,228.0 653.0,228.2 656.0,228.9 659.0,230.0 662.0,231.5 665.0,233.3 668.0,235.4 671.0,237.7 674.0,240.0 677.0,242.3 680.0,244.6 683.0,246.7 686.0,248.5 689.0,250.0 692.0,251.1 695.0,251.8 698.0,252.0 701.0,251.8 704.0,251.1 707.0,250.0 710.0,248.5 713.0,246.7 716.0,244.6 719.0,242.3 722.0,240.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+  <text x="626" y="264" font-family="DejaVu Sans" font-size="9.2" fill="#334155" text-anchor="middle">Cisaillement vertical (transversale)</text>
+  <line x1="560" y1="286" x2="690" y2="286" stroke="#4527a0" stroke-width="2" marker-end="url(#arrViolet)"/>
+  <text x="626" y="302" font-family="DejaVu Sans" font-size="9.2" font-weight="bold" fill="#4527a0" text-anchor="middle">Direction de propagation</text>
+</svg>
